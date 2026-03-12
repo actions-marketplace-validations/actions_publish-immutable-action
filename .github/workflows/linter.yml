@@ -21,7 +21,7 @@ jobs:
     steps:
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6.0.2
         # this is necessary based on https://github.com/super-linter/super-linter?tab=readme-ov-file#get-started
         with:
           fetch-depth: 0
